@@ -15,8 +15,8 @@ I was an advisor on the software team, working alongside the wet lab and enginee
 
 A web dashboard for monitoring and controlling a duckweed cultivator in real time: adjusting the red/blue LED grow-light settings and viewing telemetry from the device (temperature, pH, biomass).
 
-- Angular front end that talks only to the back end
-- The back end sanitizes data, throttles requests and is the only part that talks to the database
+- Angular front end that talks to a Python back end via FastAPI
+- The back end sanitizes data, throttles requests and talks to the database
 - The device's microcontroller sends readings to the back end every 10 seconds
 
 <video autoplay loop muted playsinline controls width="100%">
