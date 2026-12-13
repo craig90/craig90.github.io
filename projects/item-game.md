@@ -27,11 +27,11 @@ A single Java back end contains the game logic and works with two front ends:
 
 The project is a Gradle multi-module build (`shared`, `backend`, `desktop`), so both clients use the same game rules.
 
-## What I worked on
+## How the Project Evolved
 
 - Designed and implemented the game logic in Java, starting as a command-line program, with the goal of making it reusable for future UIs.
-- Built a Swing UI on top of the back end.
-- Then built a web UI with React and connected it to the same back end with a Spring Boot REST API.
+- Built a Swing graphical user interface on top of the back end with hover tooltips for item stats and drag-and-drop equipping.
+- Built a web UI with React and connected it to the same back end with a Spring Boot REST API implementing the same hover tooltip and drag-and-drop features.
 
 ## Links
 
