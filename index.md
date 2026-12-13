@@ -20,7 +20,7 @@ A character-and-loot game with randomly generated items, an equipment system and
 
 ## [Transposon Machine Learning](projects/transposon-ml.html)
 
-Classifying transposable elements (TEs, or "jumping genes") from raw DNA sequences. I built a number of preprocessing scripts that feed one dataset into several tools (**TE-Atlas**, **Weka** and **GLARE**) so they can be compared, and I wrote a custom **CNN + LSTM** classifier in PyTorch.
+Classifying transposable elements (TEs, or "jumping genes") from raw DNA sequences. I built a number of preprocessing scripts that feed one dataset into several tools (**TE-Atlas**, **Weka** and **GLARE**) so they can be compared, and I wrote a custom **Convolutional LSTM** classifier in PyTorch.
 
 **Stack:** Python · pandas · scikit-learn · Weka · PyTorch · Jupyter
 [Read more →](projects/transposon-ml.html) · [GitHub](https://github.com/craig90/TransposonMachineLearning)
